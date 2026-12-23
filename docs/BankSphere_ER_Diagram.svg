@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="880" viewBox="0 0 1480 880">
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="1480" height="880" fill="#FFFFFF"/>
+
+  <!-- Subtle background dot grid -->
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="0.8" fill="#E2E8F0"/>
+  </pattern>
+  <rect x="0" y="82" width="1480" height="798" fill="url(#dots)"/>
+
+  <!-- Header banner -->
+  <rect x="0" y="0" width="1480" height="82" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="1480" height="5" fill="#1E3A8A"/>
+  <line x1="0" y1="82" x2="1480" y2="82" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="60" y="40" class="font-sans" font-size="24" font-weight="700" fill="#0F172A">BankSphere — Entity Relationship Diagram</text>
+  <text x="60" y="64" class="font-sans" font-size="12.5" fill="#475569">Digital Banking Platform  |  MySQL Relational Schema  |  Sprint 1 — Task S1-T2 (BS-2)</text>
+
+  <!-- Summary pill -->
+  <rect x="980" y="23" width="440" height="36" rx="18" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="1200" y="45" class="font-sans" font-size="11.5" text-anchor="middle" fill="#1E3A8A">
+    <tspan font-weight="700">6</tspan> Entities  •  <tspan font-weight="700">30</tspan> Attributes  •  <tspan font-weight="700">6</tspan> PK  •  <tspan font-weight="700">4</tspan> FK  •  <tspan font-weight="700">4</tspan> Relationships (1:N)
+  </text>
+
+
+  <!-- Standalone entity highlight for Branch -->
+  <rect x="46" y="456" width="358" height="200" rx="8"
+        fill="#F8FAFC" fill-opacity="0.7" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="6,4"/>
+  <text x="225.0" y="640" class="font-sans" font-size="10.5"
+        font-style="italic" text-anchor="middle" fill="#475569">Standalone entity — no foreign key relationships</text>
+
+
+  <!-- Relationships (Crow's Foot Notation, 1:N) -->
+  <path d="M 390 176.0 L 445.0 176.0 L 445.0 212.0 L 500 212.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+  <line x1="398" y1="169.0" x2="398" y2="183.0" stroke="#334155" stroke-width="1.8"/><line x1="404" y1="169.0" x2="404" y2="183.0" stroke="#334155" stroke-width="1.8"/>
+  <line x1="486" y1="212.0" x2="500" y2="205.0" stroke="#334155" stroke-width="1.8"/><line x1="486" y1="212.0" x2="500" y2="212.0" stroke="#334155" stroke-width="1.8"/><line x1="486" y1="212.0" x2="500" y2="219.0" stroke="#334155" stroke-width="1.8"/><circle cx="481" cy="212.0" r="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+  <rect x="412.0" y="156.0" width="66" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="445.0" y="169.5" class="font-sans" font-size="9.5" font-weight="700" text-anchor="middle" fill="#0F172A">1:N owns</text>
+  <path d="M 890 176.0 L 950.0 176.0 L 950.0 212.0 L 1010 212.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+  <line x1="898" y1="169.0" x2="898" y2="183.0" stroke="#334155" stroke-width="1.8"/><line x1="904" y1="169.0" x2="904" y2="183.0" stroke="#334155" stroke-width="1.8"/>
+  <line x1="996" y1="212.0" x2="1010" y2="205.0" stroke="#334155" stroke-width="1.8"/><line x1="996" y1="212.0" x2="1010" y2="212.0" stroke="#334155" stroke-width="1.8"/><line x1="996" y1="212.0" x2="1010" y2="219.0" stroke="#334155" stroke-width="1.8"/><circle cx="991" cy="212.0" r="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+  <rect x="909.0" y="156.0" width="82" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="950.0" y="169.5" class="font-sans" font-size="9.5" font-weight="700" text-anchor="middle" fill="#0F172A">1:N records</text>
+  <line x1="695.0" y1="374" x2="695.0" y2="470" stroke="#334155" stroke-width="1.8"/>
+  <line x1="688.0" y1="382" x2="702.0" y2="382" stroke="#334155" stroke-width="1.8"/><line x1="688.0" y1="388" x2="702.0" y2="388" stroke="#334155" stroke-width="1.8"/>
+  <line x1="695.0" y1="456" x2="688.0" y2="470" stroke="#334155" stroke-width="1.8"/><line x1="695.0" y1="456" x2="695.0" y2="470" stroke="#334155" stroke-width="1.8"/><line x1="695.0" y1="456" x2="702.0" y2="470" stroke="#334155" stroke-width="1.8"/><circle cx="695.0" cy="451" r="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+  <rect x="629.0" y="410.0" width="132" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="695.0" y="423.5" class="font-sans" font-size="9.5" font-weight="700" text-anchor="middle" fill="#0F172A">1:N has (AccountID)</text>
+  <line x1="1215.0" y1="374" x2="1215.0" y2="470" stroke="#334155" stroke-width="1.8"/>
+  <line x1="1208.0" y1="382" x2="1222.0" y2="382" stroke="#334155" stroke-width="1.8"/><line x1="1208.0" y1="388" x2="1222.0" y2="388" stroke="#334155" stroke-width="1.8"/>
+  <line x1="1215.0" y1="456" x2="1208.0" y2="470" stroke="#334155" stroke-width="1.8"/><line x1="1215.0" y1="456" x2="1215.0" y2="470" stroke="#334155" stroke-width="1.8"/><line x1="1215.0" y1="456" x2="1222.0" y2="470" stroke="#334155" stroke-width="1.8"/><circle cx="1215.0" cy="451" r="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+  <rect x="1132.0" y="410.0" width="166" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="1215.0" y="423.5" class="font-sans" font-size="9.5" font-weight="700" text-anchor="middle" fill="#0F172A">1:N triggers (TransactionID)</text>
+
+  <!-- Entity: Customer -->
+  <clipPath id="clip_tbl_customer">
+    <rect x="60" y="120" width="330" height="218" rx="6"/>
+  </clipPath>
+  <rect x="60" y="120" width="330" height="218" rx="6" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <g clip-path="url(#clip_tbl_customer)">
+    <rect x="60" y="120" width="330" height="38" fill="#1E3A5F"/>
+    <text x="225.0" y="144" class="font-sans" font-size="14.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Customer</text>
+    <rect x="60" y="158" width="330" height="36" fill="#FEFCE8"/>
+    <line x1="60" y1="158" x2="390" y2="158" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="120" y1="158" x2="120" y2="194" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="65" y="168.0" width="23" height="16" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="0.9"/>
+    <text x="76.5" y="179.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#92400E">PK</text>
+    <rect x="91" y="168.0" width="23" height="16" rx="3" fill="#F1F5F9" stroke="#64748B" stroke-width="0.9"/>
+    <text x="102.5" y="179.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#334155">AI</text>
+    <text x="130" y="180" class="font-sans" font-size="11.5" font-weight="700" font-style="normal" fill="#0F172A">CustomerID</text>
+    <text x="380" y="174" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="380" y="187" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">PK, AUTO_INCREMENT</text>
+    <rect x="60" y="194" width="330" height="36" fill="#FFFFFF"/>
+    <line x1="60" y1="194" x2="390" y2="194" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="120" y1="194" x2="120" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="130" y="216" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">FirstName</text>
+    <text x="380" y="216" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(50)</text>
+    <rect x="60" y="230" width="330" height="36" fill="#FFFFFF"/>
+    <line x1="60" y1="230" x2="390" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="120" y1="230" x2="120" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="130" y="252" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">LastName</text>
+    <text x="380" y="252" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(50)</text>
+    <rect x="60" y="266" width="330" height="36" fill="#F0FDFA"/>
+    <line x1="60" y1="266" x2="390" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="120" y1="266" x2="120" y2="302" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="76.0" y="276.0" width="28" height="16" rx="3" fill="#CCFBF1" stroke="#0D9488" stroke-width="0.9"/>
+    <text x="90.0" y="287.3" class="font-sans" font-size="8.2" font-weight="700" text-anchor="middle" fill="#115E59">UQ</text>
+    <text x="130" y="288" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">Email</text>
+    <text x="380" y="282" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(100)</text>    <text x="380" y="295" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">UNIQUE</text>
+    <rect x="60" y="302" width="330" height="36" fill="#F0FDFA"/>
+    <line x1="60" y1="302" x2="390" y2="302" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="120" y1="302" x2="120" y2="338" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="76.0" y="312.0" width="28" height="16" rx="3" fill="#CCFBF1" stroke="#0D9488" stroke-width="0.9"/>
+    <text x="90.0" y="323.3" class="font-sans" font-size="8.2" font-weight="700" text-anchor="middle" fill="#115E59">UQ</text>
+    <text x="130" y="324" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">NationalID</text>
+    <text x="380" y="318" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(30)</text>    <text x="380" y="331" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">UNIQUE</text>
+  </g>
+  <rect x="60" y="120" width="330" height="218" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Entity: Account -->
+  <clipPath id="clip_tbl_account">
+    <rect x="500" y="120" width="390" height="254" rx="6"/>
+  </clipPath>
+  <rect x="500" y="120" width="390" height="254" rx="6" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <g clip-path="url(#clip_tbl_account)">
+    <rect x="500" y="120" width="390" height="38" fill="#1E40AF"/>
+    <text x="695.0" y="144" class="font-sans" font-size="14.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Account</text>
+    <rect x="500" y="158" width="390" height="36" fill="#FEFCE8"/>
+    <line x1="500" y1="158" x2="890" y2="158" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="158" x2="560" y2="194" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="505" y="168.0" width="23" height="16" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="0.9"/>
+    <text x="516.5" y="179.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#92400E">PK</text>
+    <rect x="531" y="168.0" width="23" height="16" rx="3" fill="#F1F5F9" stroke="#64748B" stroke-width="0.9"/>
+    <text x="542.5" y="179.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#334155">AI</text>
+    <text x="570" y="180" class="font-sans" font-size="11.5" font-weight="700" font-style="normal" fill="#0F172A">AccountID</text>
+    <text x="880" y="174" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="880" y="187" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">PK, AUTO_INCREMENT</text>
+    <rect x="500" y="194" width="390" height="36" fill="#EFF6FF"/>
+    <line x1="500" y1="194" x2="890" y2="194" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="194" x2="560" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="516.0" y="204.0" width="28" height="16" rx="3" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.9"/>
+    <text x="530.0" y="215.3" class="font-sans" font-size="8.2" font-weight="700" text-anchor="middle" fill="#1E40AF">FK</text>
+    <text x="570" y="216" class="font-sans" font-size="11.5" font-weight="700" font-style="italic" fill="#1E3A8A">CustomerID</text>
+    <text x="880" y="210" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="880" y="223" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">FK → Customer</text>
+    <rect x="500" y="230" width="390" height="36" fill="#FFFFFF"/>
+    <line x1="500" y1="230" x2="890" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="230" x2="560" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="570" y="252" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">AccountType</text>
+    <text x="880" y="252" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(20)</text>
+    <rect x="500" y="266" width="390" height="36" fill="#FFFFFF"/>
+    <line x1="500" y1="266" x2="890" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="266" x2="560" y2="302" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="570" y="288" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">Balance</text>
+    <text x="880" y="282" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">DECIMAL(15,2)</text>    <text x="880" y="295" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">CHECK (Balance &gt;= 0)</text>
+    <rect x="500" y="302" width="390" height="36" fill="#FFFFFF"/>
+    <line x1="500" y1="302" x2="890" y2="302" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="302" x2="560" y2="338" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="570" y="324" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">OpenedDate</text>
+    <text x="880" y="324" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">DATE</text>
+    <rect x="500" y="338" width="390" height="36" fill="#FFFFFF"/>
+    <line x1="500" y1="338" x2="890" y2="338" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="338" x2="560" y2="374" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="570" y="360" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">Status</text>
+    <text x="880" y="354" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(20)</text>    <text x="880" y="367" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">DEFAULT &#x27;Active&#x27;</text>
+  </g>
+  <rect x="500" y="120" width="390" height="254" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Entity: Transaction -->
+  <clipPath id="clip_tbl_transaction">
+    <rect x="1010" y="120" width="410" height="254" rx="6"/>
+  </clipPath>
+  <rect x="1010" y="120" width="410" height="254" rx="6" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <g clip-path="url(#clip_tbl_transaction)">
+    <rect x="1010" y="120" width="410" height="38" fill="#0F766E"/>
+    <text x="1215.0" y="144" class="font-sans" font-size="14.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Transaction</text>
+    <rect x="1010" y="158" width="410" height="36" fill="#FEFCE8"/>
+    <line x1="1010" y1="158" x2="1420" y2="158" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="158" x2="1070" y2="194" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="1015" y="168.0" width="23" height="16" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="0.9"/>
+    <text x="1026.5" y="179.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#92400E">PK</text>
+    <rect x="1041" y="168.0" width="23" height="16" rx="3" fill="#F1F5F9" stroke="#64748B" stroke-width="0.9"/>
+    <text x="1052.5" y="179.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#334155">AI</text>
+    <text x="1080" y="180" class="font-sans" font-size="11.5" font-weight="700" font-style="normal" fill="#0F172A">TransactionID</text>
+    <text x="1410" y="174" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="1410" y="187" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">PK, AUTO_INCREMENT</text>
+    <rect x="1010" y="194" width="410" height="36" fill="#EFF6FF"/>
+    <line x1="1010" y1="194" x2="1420" y2="194" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="194" x2="1070" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="1026.0" y="204.0" width="28" height="16" rx="3" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.9"/>
+    <text x="1040.0" y="215.3" class="font-sans" font-size="8.2" font-weight="700" text-anchor="middle" fill="#1E40AF">FK</text>
+    <text x="1080" y="216" class="font-sans" font-size="11.5" font-weight="700" font-style="italic" fill="#1E3A8A">AccountID</text>
+    <text x="1410" y="210" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="1410" y="223" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">FK → Account</text>
+    <rect x="1010" y="230" width="410" height="36" fill="#FFFFFF"/>
+    <line x1="1010" y1="230" x2="1420" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="230" x2="1070" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="1080" y="252" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">TransactionType</text>
+    <text x="1410" y="252" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(20)</text>
+    <rect x="1010" y="266" width="410" height="36" fill="#FFFFFF"/>
+    <line x1="1010" y1="266" x2="1420" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="266" x2="1070" y2="302" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="1080" y="288" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">Amount</text>
+    <text x="1410" y="282" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">DECIMAL(15,2)</text>    <text x="1410" y="295" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">CHECK (Amount &gt; 0)</text>
+    <rect x="1010" y="302" width="410" height="36" fill="#FFFFFF"/>
+    <line x1="1010" y1="302" x2="1420" y2="302" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="302" x2="1070" y2="338" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="1080" y="324" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">TransactionDate</text>
+    <text x="1410" y="324" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">DATETIME</text>
+    <rect x="1010" y="338" width="410" height="36" fill="#FFFFFF"/>
+    <line x1="1010" y1="338" x2="1420" y2="338" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="338" x2="1070" y2="374" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="1023.0" y="348.0" width="34" height="16" rx="3" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="0.9"/>
+    <text x="1040.0" y="359.3" class="font-sans" font-size="8.2" font-weight="700" text-anchor="middle" fill="#4B5563">NULL</text>
+    <text x="1080" y="360" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">RelatedAccountID</text>
+    <text x="1410" y="354" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="1410" y="367" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">NULLABLE (No FK)</text>
+  </g>
+  <rect x="1010" y="120" width="410" height="254" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Entity: Branch -->
+  <clipPath id="clip_tbl_branch">
+    <rect x="60" y="470" width="330" height="146" rx="6"/>
+  </clipPath>
+  <rect x="60" y="470" width="330" height="146" rx="6" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <g clip-path="url(#clip_tbl_branch)">
+    <rect x="60" y="470" width="330" height="38" fill="#475569"/>
+    <text x="74" y="494" class="font-sans" font-size="14.5" font-weight="700" fill="#FFFFFF">Branch</text><rect x="298" y="480" width="78" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.18"/><text x="337" y="492.5" class="font-sans" font-size="8.5" font-weight="700" text-anchor="middle" fill="#F1F5F9">STANDALONE</text>
+    <rect x="60" y="508" width="330" height="36" fill="#FEFCE8"/>
+    <line x1="60" y1="508" x2="390" y2="508" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="120" y1="508" x2="120" y2="544" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="65" y="518.0" width="23" height="16" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="0.9"/>
+    <text x="76.5" y="529.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#92400E">PK</text>
+    <rect x="91" y="518.0" width="23" height="16" rx="3" fill="#F1F5F9" stroke="#64748B" stroke-width="0.9"/>
+    <text x="102.5" y="529.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#334155">AI</text>
+    <text x="130" y="530" class="font-sans" font-size="11.5" font-weight="700" font-style="normal" fill="#0F172A">BranchID</text>
+    <text x="380" y="524" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="380" y="537" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">PK, AUTO_INCREMENT</text>
+    <rect x="60" y="544" width="330" height="36" fill="#FFFFFF"/>
+    <line x1="60" y1="544" x2="390" y2="544" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="120" y1="544" x2="120" y2="580" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="130" y="566" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">BranchName</text>
+    <text x="380" y="566" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(100)</text>
+    <rect x="60" y="580" width="330" height="36" fill="#FFFFFF"/>
+    <line x1="60" y1="580" x2="390" y2="580" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="120" y1="580" x2="120" y2="616" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="130" y="602" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">City</text>
+    <text x="380" y="602" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(50)</text>
+  </g>
+  <rect x="60" y="470" width="330" height="146" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Entity: Card -->
+  <clipPath id="clip_tbl_card">
+    <rect x="500" y="470" width="390" height="218" rx="6"/>
+  </clipPath>
+  <rect x="500" y="470" width="390" height="218" rx="6" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <g clip-path="url(#clip_tbl_card)">
+    <rect x="500" y="470" width="390" height="38" fill="#3730A3"/>
+    <text x="695.0" y="494" class="font-sans" font-size="14.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Card</text>
+    <rect x="500" y="508" width="390" height="36" fill="#FEFCE8"/>
+    <line x1="500" y1="508" x2="890" y2="508" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="508" x2="560" y2="544" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="505" y="518.0" width="23" height="16" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="0.9"/>
+    <text x="516.5" y="529.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#92400E">PK</text>
+    <rect x="531" y="518.0" width="23" height="16" rx="3" fill="#F1F5F9" stroke="#64748B" stroke-width="0.9"/>
+    <text x="542.5" y="529.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#334155">AI</text>
+    <text x="570" y="530" class="font-sans" font-size="11.5" font-weight="700" font-style="normal" fill="#0F172A">CardID</text>
+    <text x="880" y="524" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="880" y="537" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">PK, AUTO_INCREMENT</text>
+    <rect x="500" y="544" width="390" height="36" fill="#EFF6FF"/>
+    <line x1="500" y1="544" x2="890" y2="544" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="544" x2="560" y2="580" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="516.0" y="554.0" width="28" height="16" rx="3" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.9"/>
+    <text x="530.0" y="565.3" class="font-sans" font-size="8.2" font-weight="700" text-anchor="middle" fill="#1E40AF">FK</text>
+    <text x="570" y="566" class="font-sans" font-size="11.5" font-weight="700" font-style="italic" fill="#1E3A8A">AccountID</text>
+    <text x="880" y="560" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="880" y="573" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">FK → Account</text>
+    <rect x="500" y="580" width="390" height="36" fill="#FFFFFF"/>
+    <line x1="500" y1="580" x2="890" y2="580" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="580" x2="560" y2="616" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="570" y="602" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">CardNumberMasked</text>
+    <text x="880" y="602" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(20)</text>
+    <rect x="500" y="616" width="390" height="36" fill="#FFFFFF"/>
+    <line x1="500" y1="616" x2="890" y2="616" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="616" x2="560" y2="652" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="570" y="638" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">ExpiryDate</text>
+    <text x="880" y="638" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">DATE</text>
+    <rect x="500" y="652" width="390" height="36" fill="#FFFFFF"/>
+    <line x1="500" y1="652" x2="890" y2="652" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="560" y1="652" x2="560" y2="688" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="570" y="674" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">Status</text>
+    <text x="880" y="674" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(20)</text>
+  </g>
+  <rect x="500" y="470" width="390" height="218" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Entity: FraudFlag -->
+  <clipPath id="clip_tbl_fraudflag">
+    <rect x="1010" y="470" width="410" height="218" rx="6"/>
+  </clipPath>
+  <rect x="1010" y="470" width="410" height="218" rx="6" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <g clip-path="url(#clip_tbl_fraudflag)">
+    <rect x="1010" y="470" width="410" height="38" fill="#9F1239"/>
+    <text x="1215.0" y="494" class="font-sans" font-size="14.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">FraudFlag</text>
+    <rect x="1010" y="508" width="410" height="36" fill="#FEFCE8"/>
+    <line x1="1010" y1="508" x2="1420" y2="508" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="508" x2="1070" y2="544" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="1015" y="518.0" width="23" height="16" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="0.9"/>
+    <text x="1026.5" y="529.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#92400E">PK</text>
+    <rect x="1041" y="518.0" width="23" height="16" rx="3" fill="#F1F5F9" stroke="#64748B" stroke-width="0.9"/>
+    <text x="1052.5" y="529.3" class="font-sans" font-size="8" font-weight="700" text-anchor="middle" fill="#334155">AI</text>
+    <text x="1080" y="530" class="font-sans" font-size="11.5" font-weight="700" font-style="normal" fill="#0F172A">FlagID</text>
+    <text x="1410" y="524" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="1410" y="537" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">PK, AUTO_INCREMENT</text>
+    <rect x="1010" y="544" width="410" height="36" fill="#EFF6FF"/>
+    <line x1="1010" y1="544" x2="1420" y2="544" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="544" x2="1070" y2="580" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="1026.0" y="554.0" width="28" height="16" rx="3" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.9"/>
+    <text x="1040.0" y="565.3" class="font-sans" font-size="8.2" font-weight="700" text-anchor="middle" fill="#1E40AF">FK</text>
+    <text x="1080" y="566" class="font-sans" font-size="11.5" font-weight="700" font-style="italic" fill="#1E3A8A">TransactionID</text>
+    <text x="1410" y="560" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">INT</text>    <text x="1410" y="573" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">FK → Transaction</text>
+    <rect x="1010" y="580" width="410" height="36" fill="#FFFFFF"/>
+    <line x1="1010" y1="580" x2="1420" y2="580" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="580" x2="1070" y2="616" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="1080" y="602" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">Reason</text>
+    <text x="1410" y="602" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">VARCHAR(200)</text>
+    <rect x="1010" y="616" width="410" height="36" fill="#FFFFFF"/>
+    <line x1="1010" y1="616" x2="1420" y2="616" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="616" x2="1070" y2="652" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="1080" y="638" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">FlaggedOn</text>
+    <text x="1410" y="638" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">DATETIME</text>
+    <rect x="1010" y="652" width="410" height="36" fill="#FFFFFF"/>
+    <line x1="1010" y1="652" x2="1420" y2="652" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="1070" y1="652" x2="1070" y2="688" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="1080" y="674" class="font-sans" font-size="11.5" font-weight="500" font-style="normal" fill="#0F172A">Reviewed</text>
+    <text x="1410" y="668" class="font-mono" font-size="10.2" text-anchor="end" fill="#334155">BOOLEAN</text>    <text x="1410" y="681" class="font-sans" font-size="8.2" text-anchor="end" fill="#64748B">DEFAULT FALSE</text>
+  </g>
+  <rect x="1010" y="470" width="410" height="218" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Legend -->
+  <rect x="60" y="725" width="1360" height="118" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="80" y="749" class="font-sans" font-size="11" font-weight="700" fill="#1E293B" letter-spacing="0.4">LEGEND &amp; KEY CONSTRAINTS</text>
+
+  <rect x="80" y="761" width="38" height="17" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="99" y="773" class="font-sans" font-size="8.8" font-weight="700" text-anchor="middle" fill="#92400E">PK</text>
+  <text x="127" y="773.5" class="font-sans" font-size="10.5" fill="#334155">Primary Key — Unique row identifier</text>
+  <rect x="80" y="786" width="38" height="17" rx="3" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="99" y="798" class="font-sans" font-size="8.8" font-weight="700" text-anchor="middle" fill="#1E40AF">FK</text>
+  <text x="127" y="798.5" class="font-sans" font-size="10.5" fill="#334155">Foreign Key — References parent PK</text>
+  <rect x="80" y="811" width="38" height="17" rx="3" fill="#CCFBF1" stroke="#0D9488" stroke-width="1"/>
+  <text x="99" y="823" class="font-sans" font-size="8.8" font-weight="700" text-anchor="middle" fill="#115E59">UQ</text>
+  <text x="127" y="823.5" class="font-sans" font-size="10.5" fill="#334155">Unique — No duplicate values allowed</text>
+  <rect x="420" y="761" width="38" height="17" rx="3" fill="#F1F5F9" stroke="#64748B" stroke-width="1"/>
+  <text x="439" y="773" class="font-sans" font-size="8.8" font-weight="700" text-anchor="middle" fill="#334155">AI</text>
+  <text x="467" y="773.5" class="font-sans" font-size="10.5" fill="#334155">Auto Increment — MySQL automatic ID</text>
+  <rect x="420" y="786" width="38" height="17" rx="3" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="439" y="798" class="font-sans" font-size="8.8" font-weight="700" text-anchor="middle" fill="#4B5563">NULL</text>
+  <text x="467" y="798.5" class="font-sans" font-size="10.5" fill="#334155">Nullable / Optional (no FK on RelatedAccountID)</text>
+  <line x1="775" y1="741" x2="775" y2="827" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="800" y="749" class="font-sans" font-size="11" font-weight="700" fill="#1E293B" letter-spacing="0.4">CROW'S FOOT CARDINALITY</text>
+  <rect x="800" y="765" width="72" height="24" rx="4" fill="#FFFFFF" stroke="#64748B" stroke-width="1"/>
+  <text x="836" y="780.5" class="font-sans" font-size="9.5" text-anchor="middle" fill="#0F172A">Parent (1)</text>
+  <rect x="986" y="765" width="78" height="24" rx="4" fill="#FFFFFF" stroke="#64748B" stroke-width="1"/>
+  <text x="1025" y="780.5" class="font-sans" font-size="9.5" text-anchor="middle" fill="#0F172A">Child (0..N)</text>
+  <line x1="872" y1="777" x2="986" y2="777" stroke="#334155" stroke-width="1.8"/>
+  <line x1="880" y1="770" x2="880" y2="784" stroke="#334155" stroke-width="1.8"/><line x1="886" y1="770" x2="886" y2="784" stroke="#334155" stroke-width="1.8"/>
+  <line x1="972" y1="777" x2="986" y2="770" stroke="#334155" stroke-width="1.8"/><line x1="972" y1="777" x2="986" y2="777" stroke="#334155" stroke-width="1.8"/><line x1="972" y1="777" x2="986" y2="784" stroke="#334155" stroke-width="1.8"/><circle cx="967" cy="777" r="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+  <rect x="910.0" y="767" width="34" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="927.0" y="780.5" class="font-sans" font-size="9.5" font-weight="700" text-anchor="middle" fill="#0F172A">1:N</text>
+  <text x="800" y="809" class="font-sans" font-size="10.2" fill="#334155"><tspan font-weight="700">||</tspan>  Mandatory One (parent side)     <tspan font-weight="700">0&lt;</tspan>  Zero or Many (child side, 1:N)</text>
+  <text x="800" y="826" class="font-sans" font-size="10" fill="#64748B">All 4 relationships enforce referential integrity via MySQL FOREIGN KEY constraints. Branch is standalone.</text>
+  <text x="1420" y="864" class="font-sans" font-size="10" text-anchor="end" fill="#64748B">Hexaware Mavericks Python Foundation Training  •  BankSphere Incremental Capstone  •  S1-T2 (BS-2)</text>
+</svg>
