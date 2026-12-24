@@ -28,7 +28,7 @@
 
 ### Execution Procedure Used
 ```bash
-mysql --force --table -u root -p < /Users/apple/Projects/BankSphere/sql/verify_schema.sql
+mysql --force --table -u root -p < sql/verify_schema.sql
 ```
 
 - **Preflight gate (Section 2B):** All 7 checks returned `PASS` (`@@SESSION.foreign_key_checks = 1`, `InnoDB` on all 6 tables, parent/baseline IDs `1` and `2` present, zero duplicate `Email`/`NationalID`, zero self-transfers, zero collisions in `<= -9000` / `-99999`).
